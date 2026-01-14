@@ -6,3 +6,8 @@ sky:
     database: sky_take_out
     username: root
     password: 111111
+  alioss:
+    bucket-name: web-changqiongwm
+    endpoint: oss-cn-hangzhou.aliyuncs.com
+    access-key-secret: W05OWF4IWXs9azvr2wlayMibPtHjG5
+    access-key-id: LTAI5tDnbif4dAHMWnDKZhwD
